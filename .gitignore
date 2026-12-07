@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# OpenStreetMap caches: rebuilt automatically (raw graph is re-downloaded only if osm_net.npz is missing)
+data/osm_bike_zone1.graphml
+data/osm_mat_*.npz
+data/*.lock
+data/*.tmp*
+data/_overpass_cache/

@@ -1,0 +1,234 @@
+order_id,placed,placed_min,pickup_area,pickup_lat,pickup_lon,drop_area,drop_lat,drop_lon,straight_km,road_km,ride_min,deadline,min | Nearest rider,on_time | Nearest rider,min | Batching,on_time | Batching,min | Staging at hubs,on_time | Staging at hubs,min | Hold & combine,on_time | Hold & combine,min | Batching + staging,on_time | Batching + staging
+0,10:01,1.3,Seven Dials / Covent Garden,51.51441,-0.12883,Seven Dials / Covent Garden,51.51828,-0.11655,0.95,1.71,8.0,11:01,18.9,True,18.9,True,18.9,True,19.8,True,18.9,True
+1,10:03,3.7,Mayfair / Bond St,51.5105,-0.14307,Seven Dials / Covent Garden,51.51807,-0.12411,1.56,1.93,9.1,11:03,18.6,True,18.6,True,18.6,True,21.0,True,18.6,True
+2,10:07,7.8,Shoreditch / Spitalfields edge,51.5264,-0.08354,Knightsbridge / Sloane St,51.50612,-0.14641,4.91,5.94,29.3,11:07,49.1,True,49.1,True,49.1,True,51.2,True,49.1,True
+3,10:09,9.2,South Kensington,51.49599,-0.17836,City / Barbican,51.50773,-0.08742,6.44,7.79,37.1,11:09,56.6,True,56.6,True,53.9,True,62.6,False,56.6,True
+4,10:10,10.2,Seven Dials / Covent Garden,51.50865,-0.12462,Westminster / Victoria,51.5013,-0.13447,1.06,1.83,9.3,11:10,24.2,True,24.2,True,24.2,True,29.3,True,24.2,True
+5,10:21,21.3,Marylebone,51.52181,-0.15043,Holborn / Bloomsbury,51.51559,-0.10786,3.03,4.48,19.9,11:21,40.2,True,40.2,True,40.2,True,40.2,True,40.2,True
+6,10:34,34.4,Belgravia,51.49608,-0.15259,South Bank / Southwark,51.49594,-0.09118,4.26,5.51,26.8,11:34,27.2,True,27.2,True,27.1,True,33.2,True,27.1,True
+7,10:36,36.4,Mayfair / Bond St,51.51217,-0.14495,Westminster / Victoria,51.49615,-0.14941,1.81,2.63,12.0,11:36,22.7,True,22.7,True,22.7,True,23.3,True,22.7,True
+8,10:38,38.8,Mayfair / Bond St,51.51434,-0.14805,City / Barbican,51.52527,-0.07881,4.95,5.82,28.7,11:38,42.5,True,44.4,True,42.5,True,47.9,True,42.5,True
+9,10:43,43.0,Seven Dials / Covent Garden,51.51169,-0.1266,Paddington / Bayswater edge,51.51534,-0.17992,3.72,5.05,23.4,11:43,36.2,True,36.2,True,36.2,True,38.0,True,36.2,True
+10,10:44,44.4,South Bank / Southwark,51.50347,-0.10191,City / Barbican,51.51664,-0.07403,2.42,3.1,15.0,11:44,33.5,True,32.1,True,33.4,True,39.5,True,33.4,True
+11,10:46,46.2,Holborn / Bloomsbury,51.52138,-0.11866,City / Barbican,51.5064,-0.09676,2.25,3.38,15.7,11:46,28.4,True,28.4,True,28.4,True,28.4,True,28.4,True
+12,10:51,51.2,City / Barbican,51.52012,-0.09672,South Kensington,51.49344,-0.17096,5.94,7.49,34.0,11:51,59.9,True,49.1,True,50.8,True,65.9,False,50.8,True
+13,10:55,55.8,Knightsbridge / Sloane St,51.49759,-0.16221,Mayfair / Bond St,51.51671,-0.14116,2.58,3.51,17.0,11:55,33.5,True,33.5,True,31.4,True,39.5,True,31.4,True
+14,10:58,58.1,Marylebone,51.52569,-0.15221,Mayfair / Bond St,51.51539,-0.15538,1.17,1.82,8.1,11:58,26.6,True,26.6,True,20.9,True,32.6,True,20.9,True
+15,10:58,58.2,Paddington / Bayswater edge,51.51394,-0.18278,Paddington / Bayswater edge,51.5127,-0.16963,0.92,1.4,6.6,11:58,26.6,True,33.4,True,26.7,True,32.6,True,33.4,True
+16,10:59,59.4,Soho / Regent St,51.51688,-0.13166,Soho / Regent St,51.50799,-0.14506,1.36,1.69,7.7,11:59,18.8,True,21.8,True,18.8,True,23.6,True,18.8,True
+17,11:03,63.3,Knightsbridge / Sloane St,51.50516,-0.16176,South Bank / Southwark,51.5016,-0.09799,4.44,5.03,26.1,12:03,35.4,True,34.9,True,34.9,True,40.1,True,34.9,True
+18,11:09,69.7,Mayfair / Bond St,51.51122,-0.15185,South Kensington,51.50014,-0.17405,1.97,3.0,12.4,12:09,25.5,True,22.9,True,23.1,True,30.5,True,27.1,True
+19,11:21,81.1,Westminster / Victoria,51.49708,-0.13508,Westminster / Victoria,51.4889,-0.14252,1.05,1.31,5.8,12:21,21.7,True,18.7,True,20.2,True,21.1,True,20.2,True
+20,11:23,83.3,Seven Dials / Covent Garden,51.51135,-0.13076,Marylebone,51.52478,-0.15871,2.45,3.3,15.4,12:23,30.3,True,30.3,True,29.3,True,33.8,True,29.3,True
+21,11:31,91.7,Seven Dials / Covent Garden,51.51631,-0.1239,Holborn / Bloomsbury,51.52326,-0.11402,1.03,1.56,7.6,12:31,22.3,True,33.1,True,22.3,True,32.3,True,22.3,True
+22,11:34,94.3,Seven Dials / Covent Garden,51.51256,-0.12785,Holborn / Bloomsbury,51.51354,-0.10847,1.35,1.72,8.5,12:34,24.9,True,24.9,True,18.8,True,30.9,True,18.8,True
+23,11:35,96.0,Seven Dials / Covent Garden,51.51112,-0.12891,Holborn / Bloomsbury,51.5256,-0.11717,1.8,2.41,11.4,12:35,31.2,True,32.4,True,22.2,True,31.6,True,22.2,True
+24,11:38,98.1,Soho / Regent St,51.51253,-0.13471,Seven Dials / Covent Garden,51.5083,-0.12436,0.86,1.75,8.1,12:38,20.6,True,20.6,True,16.1,True,26.6,True,16.1,True
+25,11:43,103.1,Knightsbridge / Sloane St,51.505,-0.16007,Holborn / Bloomsbury,51.51106,-0.11416,3.25,4.64,24.1,12:43,33.1,True,33.1,True,35.5,True,39.1,True,34.3,True
+26,11:44,104.9,Seven Dials / Covent Garden,51.51583,-0.12385,Seven Dials / Covent Garden,51.52348,-0.13781,1.29,1.6,7.1,12:44,22.9,True,22.9,True,17.4,True,28.9,True,17.4,True
+27,11:46,106.8,Marylebone,51.52132,-0.14977,Seven Dials / Covent Garden,51.51723,-0.13003,1.44,2.08,8.9,12:46,23.2,True,23.7,True,18.0,True,29.2,True,18.0,True
+28,11:52,112.3,Belgravia,51.49878,-0.15513,Holborn / Bloomsbury,51.51715,-0.12747,2.8,3.52,16.2,12:52,26.6,True,26.6,True,26.6,True,29.7,True,26.6,True
+29,11:52,112.7,Mayfair / Bond St,51.51319,-0.1501,Soho / Regent St,51.52047,-0.13536,1.3,1.96,8.8,12:52,31.9,True,26.3,True,23.5,True,29.3,True,23.5,True
+30,11:53,113.9,Shoreditch / Spitalfields edge,51.52507,-0.08384,Holborn / Bloomsbury,51.52673,-0.13052,3.24,4.17,18.5,12:53,31.5,True,40.0,True,34.5,True,32.4,True,42.7,True
+31,11:55,115.9,Seven Dials / Covent Garden,51.51261,-0.12624,City / Barbican,51.5243,-0.08611,3.07,3.83,16.8,12:55,34.3,True,34.3,True,34.3,True,42.5,True,34.3,True
+32,11:57,117.5,Marylebone,51.52015,-0.1568,Belgravia,51.49386,-0.14345,3.07,4.24,20.1,12:57,36.4,True,45.2,True,36.4,True,51.6,True,36.4,True
+33,12:01,121.3,South Kensington,51.49586,-0.1691,Belgravia,51.50221,-0.15631,1.13,1.87,8.1,13:01,41.2,True,24.9,True,33.6,True,47.2,True,37.0,True
+34,12:02,122.6,Shoreditch / Spitalfields edge,51.52296,-0.07697,Marylebone,51.52299,-0.14987,5.05,6.3,29.4,13:02,37.6,True,42.4,True,38.7,True,42.6,True,45.1,True
+35,12:06,127.0,Seven Dials / Covent Garden,51.51068,-0.12406,Belgravia,51.49331,-0.16738,3.57,4.36,21.8,13:06,37.1,True,36.9,True,33.1,True,43.1,True,33.1,True
+36,12:13,133.6,Knightsbridge / Sloane St,51.50063,-0.16142,Holborn / Bloomsbury,51.52271,-0.15657,2.48,3.72,16.8,13:13,45.7,True,37.2,True,33.5,True,51.7,True,40.8,True
+37,12:13,133.8,Westminster / Victoria,51.50005,-0.13624,Marylebone,51.51588,-0.15268,2.1,3.21,15.4,13:13,36.2,True,31.9,True,29.9,True,42.2,True,28.1,True
+38,12:17,137.1,South Kensington,51.49436,-0.1801,Paddington / Bayswater edge,51.51701,-0.16483,2.73,4.05,16.5,13:17,53.8,True,55.4,True,43.2,True,55.2,True,51.6,True
+39,12:17,137.9,Seven Dials / Covent Garden,51.51652,-0.12738,Marylebone,51.53176,-0.16178,2.92,4.14,18.6,13:17,29.6,True,42.8,True,29.6,True,29.6,True,29.6,True
+40,12:18,138.4,Mayfair / Bond St,51.51085,-0.14533,Belgravia,51.49993,-0.1375,1.33,2.12,10.2,13:18,49.4,True,28.4,True,24.6,True,41.5,True,25.0,True
+41,12:18,138.8,Marylebone,51.51695,-0.15343,South Kensington,51.48983,-0.17077,3.25,4.68,20.3,13:18,36.6,True,53.3,True,34.7,True,46.7,True,35.5,True
+42,12:19,139.3,Knightsbridge / Sloane St,51.50148,-0.16008,South Kensington,51.49663,-0.16653,0.7,1.12,4.8,13:19,35.1,True,40.5,True,23.9,True,41.1,True,27.6,True
+43,12:19,139.9,Seven Dials / Covent Garden,51.51288,-0.13246,Marylebone,51.5261,-0.17056,3.02,4.25,18.7,13:19,31.1,True,31.9,True,27.9,True,44.0,True,27.8,True
+44,12:21,141.3,Knightsbridge / Sloane St,51.5024,-0.15504,Paddington / Bayswater edge,51.51283,-0.16625,1.4,2.23,8.7,13:21,41.0,True,49.3,True,44.0,True,43.0,True,27.7,True
+45,12:24,145.0,Soho / Regent St,51.51296,-0.14051,Holborn / Bloomsbury,51.51939,-0.11675,1.8,2.45,11.6,13:24,42.4,True,39.1,True,42.4,True,50.4,True,25.1,True
+46,12:31,151.8,Seven Dials / Covent Garden,51.51078,-0.12677,Holborn / Bloomsbury,51.51989,-0.11388,1.35,2.37,11.4,13:31,27.3,True,20.9,True,27.3,True,36.2,True,18.2,True
+47,12:32,152.2,Seven Dials / Covent Garden,51.51422,-0.11868,Mayfair / Bond St,51.51324,-0.14084,1.54,2.11,9.0,13:32,32.5,True,22.5,True,28.9,True,45.2,True,20.6,True
+48,12:33,153.9,Mayfair / Bond St,51.51026,-0.14893,Westminster / Victoria,51.48948,-0.15946,2.42,3.56,15.4,13:33,44.6,True,46.3,True,49.0,True,50.6,True,39.6,True
+49,12:36,156.7,Mayfair / Bond St,51.51207,-0.15413,City / Barbican,51.5147,-0.11534,2.7,3.51,15.5,13:36,38.1,True,34.3,True,29.4,True,43.3,True,35.8,True
+50,12:36,157.0,Belgravia,51.49884,-0.14575,Mayfair / Bond St,51.51162,-0.13647,1.56,2.95,13.5,13:36,51.2,True,55.3,True,28.7,True,39.0,True,22.6,True
+51,12:37,157.3,Soho / Regent St,51.51306,-0.14056,Mayfair / Bond St,51.50895,-0.1344,0.62,1.17,6.4,13:37,33.8,True,39.2,True,36.3,True,39.8,True,30.6,True
+52,12:42,162.8,Mayfair / Bond St,51.51452,-0.15071,Soho / Regent St,51.51852,-0.13705,1.05,1.42,8.3,13:42,31.9,True,42.3,True,20.7,True,43.6,True,21.8,True
+53,12:43,163.2,Seven Dials / Covent Garden,51.51426,-0.12185,Belgravia,51.49828,-0.15116,2.7,3.53,17.7,13:43,47.8,True,51.0,True,36.5,True,53.8,True,26.0,True
+54,12:45,165.1,Soho / Regent St,51.51697,-0.13988,Paddington / Bayswater edge,51.51353,-0.16424,1.73,1.83,10.0,13:45,50.9,True,38.6,True,33.4,True,49.5,True,33.4,True
+55,12:49,169.7,Seven Dials / Covent Garden,51.5129,-0.13598,Mayfair / Bond St,51.51481,-0.14665,0.77,1.39,6.2,13:49,30.3,True,45.8,True,24.8,True,35.8,True,18.9,True
+56,12:50,170.2,Marylebone,51.51971,-0.15611,Belgravia,51.50118,-0.16812,2.22,3.6,14.6,13:50,35.8,True,47.8,True,47.2,True,41.8,True,31.1,True
+57,12:53,173.0,Soho / Regent St,51.51252,-0.13171,Paddington / Bayswater edge,51.51999,-0.18816,4.0,5.18,23.3,13:53,48.2,True,53.3,True,40.2,True,57.9,True,32.5,True
+58,12:54,174.8,Marylebone,51.5172,-0.1537,Shoreditch / Spitalfields edge,51.51767,-0.0831,4.89,6.74,29.8,13:54,56.3,True,61.7,False,50.5,True,66.9,False,49.8,True
+59,12:59,179.3,Belgravia,51.49761,-0.14928,Mayfair / Bond St,51.51508,-0.14361,1.98,2.76,13.1,13:59,46.1,True,30.1,True,33.0,True,45.2,True,29.9,True
+60,13:01,181.4,Knightsbridge / Sloane St,51.49954,-0.15704,Seven Dials / Covent Garden,51.51443,-0.1179,3.18,4.14,19.3,14:01,42.9,True,41.1,True,50.3,True,69.7,False,39.5,True
+61,13:02,182.6,Mayfair / Bond St,51.51427,-0.15652,Westminster / Victoria,51.48934,-0.13854,3.04,4.24,18.5,14:02,37.2,True,36.2,True,31.3,True,46.9,True,31.3,True
+62,13:06,186.2,Seven Dials / Covent Garden,51.51276,-0.12753,Holborn / Bloomsbury,51.51651,-0.12058,0.64,0.93,4.3,14:06,18.4,True,18.4,True,16.8,True,24.4,True,16.8,True
+63,13:07,187.9,Mayfair / Bond St,51.5091,-0.15174,Marylebone,51.5162,-0.15174,0.79,1.32,6.0,14:07,27.6,True,27.1,True,26.2,True,26.1,True,17.6,True
+64,13:08,188.9,Seven Dials / Covent Garden,51.51456,-0.12945,Mayfair / Bond St,51.51292,-0.141,0.82,1.43,6.6,14:08,23.1,True,32.3,True,17.4,True,28.1,True,17.4,True
+65,13:11,191.2,Soho / Regent St,51.51598,-0.13537,Mayfair / Bond St,51.50912,-0.15988,1.86,2.95,13.1,14:11,41.1,True,35.8,True,23.8,True,47.1,True,22.8,True
+66,13:14,194.8,Soho / Regent St,51.51205,-0.13615,Shoreditch / Spitalfields edge,51.52694,-0.07765,4.38,5.81,26.5,14:14,42.6,True,48.2,True,39.4,True,48.1,True,46.3,True
+67,13:15,195.4,Mayfair / Bond St,51.50993,-0.14792,Soho / Regent St,51.51284,-0.13228,1.13,1.84,8.2,14:15,33.3,True,26.7,True,22.9,True,32.1,True,22.9,True
+68,13:16,196.9,South Kensington,51.49572,-0.16966,City / Barbican,51.51963,-0.09045,6.1,7.21,34.2,14:16,52.4,True,46.7,True,49.4,True,78.7,False,47.5,True
+69,13:19,199.3,Knightsbridge / Sloane St,51.50011,-0.16652,Holborn / Bloomsbury,51.52102,-0.11916,4.02,5.13,23.8,14:19,61.7,False,53.7,True,45.2,True,48.0,True,58.7,True
+70,13:20,200.6,Soho / Regent St,51.50976,-0.13681,Knightsbridge / Sloane St,51.49853,-0.16466,2.3,3.15,14.8,14:20,42.2,True,38.6,True,32.6,True,42.6,True,28.6,True
+71,13:21,202.0,Marylebone,51.52106,-0.15118,South Kensington,51.49968,-0.1757,2.92,3.86,16.2,14:21,37.6,True,49.8,True,31.9,True,39.5,True,28.0,True
+72,13:23,203.3,Mayfair / Bond St,51.51075,-0.14318,Belgravia,51.49848,-0.14575,1.38,2.55,12.1,14:23,36.5,True,51.8,True,33.0,True,34.8,True,24.9,True
+73,13:25,205.6,South Kensington,51.49533,-0.17159,Marylebone,51.52495,-0.1422,3.87,5.57,24.0,14:25,50.9,True,47.6,True,54.0,True,48.5,True,37.7,True
+74,13:26,206.3,Knightsbridge / Sloane St,51.50159,-0.16332,Holborn / Bloomsbury,51.5129,-0.12574,2.89,3.9,17.6,14:26,49.6,True,57.0,True,43.6,True,55.8,True,46.8,True
+75,13:36,216.6,Mayfair / Bond St,51.51139,-0.15176,Seven Dials / Covent Garden,51.51173,-0.13924,0.87,1.33,5.6,14:36,32.3,True,17.8,True,17.8,True,29.0,True,17.8,True
+76,13:39,219.0,Belgravia,51.49862,-0.15512,Holborn / Bloomsbury,51.5169,-0.14746,2.1,2.62,12.6,14:39,38.0,True,24.4,True,22.3,True,32.7,True,27.0,True
+77,13:42,222.1,City / Barbican,51.51128,-0.09295,City / Barbican,51.52246,-0.09893,1.31,1.88,8.6,14:42,33.9,True,19.8,True,23.8,True,51.4,True,24.5,True
+78,13:43,223.6,Mayfair / Bond St,51.51003,-0.14913,South Kensington,51.49185,-0.19062,3.52,4.9,20.5,14:43,36.8,True,33.2,True,31.1,True,47.9,True,31.1,True
+79,13:44,224.8,Knightsbridge / Sloane St,51.50136,-0.16034,Shoreditch / Spitalfields edge,51.52422,-0.08738,5.66,6.89,30.5,14:44,75.7,False,55.7,True,69.7,False,55.7,True,46.2,True
+80,13:45,225.4,City / Barbican,51.52123,-0.10014,Mayfair / Bond St,51.52012,-0.15307,3.67,5.28,24.1,14:45,65.7,False,41.3,True,49.3,True,80.4,False,50.2,True
+81,13:46,226.7,Seven Dials / Covent Garden,51.51145,-0.12831,Mayfair / Bond St,51.50882,-0.14615,1.27,2.07,10.7,14:46,48.7,True,29.9,True,38.2,True,50.7,True,28.9,True
+82,13:47,227.8,Soho / Regent St,51.51414,-0.13213,City / Barbican,51.52693,-0.08822,3.36,4.23,19.8,14:47,52.8,True,55.8,True,47.0,True,62.0,False,27.0,True
+83,13:50,230.5,Seven Dials / Covent Garden,51.5162,-0.12724,Knightsbridge / Sloane St,51.50348,-0.17505,3.6,4.6,19.4,14:50,47.6,True,51.9,True,33.6,True,52.6,True,37.9,True
+84,13:53,233.7,Marylebone,51.52399,-0.15718,Seven Dials / Covent Garden,51.50935,-0.11825,3.15,4.22,19.4,14:53,53.7,True,46.1,True,59.0,True,47.4,True,31.8,True
+85,14:02,242.5,Seven Dials / Covent Garden,51.51403,-0.12561,Shoreditch / Spitalfields edge,51.52223,-0.07369,3.71,4.84,21.8,15:02,45.8,True,44.2,True,40.5,True,44.0,True,43.1,True
+86,14:09,249.6,Seven Dials / Covent Garden,51.51539,-0.13084,Marylebone,51.51099,-0.1582,1.96,2.2,10.3,15:09,27.7,True,33.3,True,22.5,True,31.3,True,32.5,True
+87,14:10,250.4,Mayfair / Bond St,51.50884,-0.14641,South Bank / Southwark,51.5127,-0.12189,1.75,2.66,11.7,15:10,31.5,True,23.9,True,25.2,True,28.1,True,25.3,True
+88,14:12,252.1,Knightsbridge / Sloane St,51.50382,-0.15863,Mayfair / Bond St,51.51812,-0.15115,1.67,2.96,12.4,15:12,59.1,True,30.3,True,38.5,True,48.3,True,26.5,True
+89,14:12,252.2,Mayfair / Bond St,51.51335,-0.14467,Shoreditch / Spitalfields edge,51.52369,-0.07848,4.73,5.53,26.0,15:12,47.0,True,47.5,True,48.7,True,53.3,True,45.0,True
+90,14:13,253.0,Seven Dials / Covent Garden,51.51127,-0.12585,Paddington / Bayswater edge,51.51891,-0.18437,4.14,5.5,24.9,15:13,42.7,True,41.5,True,39.9,True,39.5,True,40.6,True
+91,14:17,257.7,Seven Dials / Covent Garden,51.51546,-0.12679,City / Barbican,51.5084,-0.08695,2.87,3.46,16.7,15:17,53.2,True,35.4,True,48.7,True,64.4,False,31.3,True
+92,14:19,259.3,Seven Dials / Covent Garden,51.51296,-0.12798,Paddington / Bayswater edge,51.51457,-0.18041,3.64,4.7,20.8,15:19,39.3,True,53.4,True,41.6,True,59.0,True,37.7,True
+93,14:30,270.3,City / Barbican,51.51568,-0.09535,Mayfair / Bond St,51.51592,-0.17156,5.28,6.46,31.1,15:30,61.0,False,45.0,True,55.1,True,47.7,True,45.0,True
+94,14:31,271.0,Shoreditch / Spitalfields edge,51.52668,-0.07625,Seven Dials / Covent Garden,51.51082,-0.12167,3.61,4.9,22.3,15:31,57.7,True,30.8,True,54.1,True,56.6,True,42.3,True
+95,14:33,273.0,Marylebone,51.51846,-0.14926,Knightsbridge / Sloane St,51.50099,-0.15127,1.95,2.53,12.0,15:33,40.1,True,27.3,True,26.0,True,38.5,True,23.4,True
+96,14:34,274.8,Mayfair / Bond St,51.51331,-0.15069,Westminster / Victoria,51.49893,-0.12755,2.26,3.92,19.0,15:34,46.5,True,41.3,True,25.3,True,46.3,True,41.2,True
+97,14:38,278.4,Soho / Regent St,51.51177,-0.14153,Seven Dials / Covent Garden,51.51257,-0.11436,1.88,2.56,12.2,15:38,27.3,True,35.1,True,22.6,True,32.1,True,22.6,True
+98,14:38,278.4,Mayfair / Bond St,51.51361,-0.14631,Paddington / Bayswater edge,51.51293,-0.17073,1.69,2.38,10.7,15:38,37.6,True,26.3,True,35.1,True,34.4,True,25.2,True
+99,14:38,278.8,Marylebone,51.52099,-0.14866,Mayfair / Bond St,51.50651,-0.13515,1.86,2.58,12.1,15:38,56.7,True,27.5,True,51.4,True,54.9,True,22.1,True
+100,14:39,279.4,Marylebone,51.51757,-0.15354,Holborn / Bloomsbury,51.50952,-0.11807,2.62,3.64,17.1,15:39,36.2,True,50.1,True,33.7,True,61.9,False,28.9,True
+101,14:42,282.8,Knightsbridge / Sloane St,51.50495,-0.1628,Paddington / Bayswater edge,51.51939,-0.17627,1.86,3.21,15.1,15:42,47.2,True,45.0,True,48.8,True,44.2,True,29.8,True
+102,14:51,291.4,Soho / Regent St,51.51453,-0.14112,Mayfair / Bond St,51.50761,-0.16638,1.91,3.73,16.3,15:51,38.1,True,37.9,True,34.1,True,31.3,True,36.2,True
+103,14:51,291.7,Soho / Regent St,51.51042,-0.13052,City / Barbican,51.53122,-0.09429,3.41,4.37,20.9,15:51,58.7,True,38.0,True,50.9,True,64.9,False,32.0,True
+104,14:51,291.9,Mayfair / Bond St,51.50807,-0.14968,Seven Dials / Covent Garden,51.51018,-0.12566,1.68,2.2,10.4,15:51,54.4,True,31.3,True,29.3,True,55.5,True,26.5,True
+105,14:52,292.8,Mayfair / Bond St,51.51723,-0.15095,Mayfair / Bond St,51.51174,-0.15422,0.65,1.28,5.7,15:52,44.6,True,29.7,True,45.1,True,49.3,True,24.8,True
+106,14:53,293.5,Knightsbridge / Sloane St,51.50613,-0.15945,South Kensington,51.49767,-0.16998,1.19,2.71,13.3,15:53,72.6,False,37.4,True,39.8,True,49.4,True,38.7,True
+107,14:54,294.0,Knightsbridge / Sloane St,51.50327,-0.15957,Seven Dials / Covent Garden,51.51688,-0.11739,3.29,4.13,18.1,15:54,55.4,True,58.2,True,57.0,True,61.8,False,42.4,True
+108,14:54,294.4,Soho / Regent St,51.51233,-0.14209,Mayfair / Bond St,51.50476,-0.13902,0.87,1.33,6.1,15:54,37.6,True,34.7,True,44.4,True,40.2,True,22.7,True
+109,15:05,305.6,Marylebone,51.52285,-0.14792,City / Barbican,51.50782,-0.09065,4.31,6.08,27.6,16:05,58.8,True,59.1,True,60.1,False,55.5,True,44.7,True
+110,15:10,310.4,Soho / Regent St,51.50852,-0.13443,Holborn / Bloomsbury,51.50866,-0.10415,2.1,3.46,15.8,16:10,49.3,True,47.1,True,36.6,True,56.9,True,32.1,True
+111,15:11,311.0,City / Barbican,51.51922,-0.09367,Marylebone,51.5329,-0.14649,3.96,5.98,27.3,16:11,70.2,False,50.2,True,72.1,False,70.0,False,50.2,True
+112,15:11,311.8,Soho / Regent St,51.51395,-0.135,Westminster / Victoria,51.49611,-0.13712,1.99,3.21,15.0,16:11,51.4,True,46.4,True,39.6,True,54.2,True,43.1,True
+113,15:17,317.8,Knightsbridge / Sloane St,51.50441,-0.16556,Mayfair / Bond St,51.50554,-0.13432,2.17,3.04,12.3,16:17,31.4,True,24.1,True,38.0,True,25.7,True,23.3,True
+114,15:18,318.8,Seven Dials / Covent Garden,51.5151,-0.12166,Holborn / Bloomsbury,51.52438,-0.11452,1.14,1.82,9.0,16:18,47.0,True,26.0,True,37.7,True,44.0,True,16.6,True
+115,15:25,325.1,Seven Dials / Covent Garden,51.51399,-0.13081,Westminster / Victoria,51.50032,-0.13572,1.56,2.53,12.1,16:25,37.8,True,24.7,True,34.0,True,30.5,True,21.4,True
+116,15:25,325.2,Seven Dials / Covent Garden,51.51217,-0.12775,Westminster / Victoria,51.49538,-0.13201,1.89,2.52,14.1,16:25,37.4,True,32.4,True,34.4,True,37.9,True,28.8,True
+117,15:25,325.3,Belgravia,51.50135,-0.15098,Paddington / Bayswater edge,51.51623,-0.16812,2.04,2.28,9.3,16:25,29.1,True,25.8,True,32.5,True,28.2,True,22.2,True
+118,15:31,331.3,Paddington / Bayswater edge,51.5179,-0.17928,City / Barbican,51.52154,-0.09111,6.12,7.76,35.7,16:31,47.4,True,36.1,True,48.8,True,66.9,False,41.1,True
+119,15:31,331.7,Knightsbridge / Sloane St,51.49923,-0.15395,City / Barbican,51.51161,-0.081,5.24,6.33,29.0,16:31,65.4,False,44.7,True,50.9,True,55.1,True,43.3,True
+120,15:34,334.2,Seven Dials / Covent Garden,51.51225,-0.12768,Paddington / Bayswater edge,51.5135,-0.1778,3.48,4.24,19.1,16:34,41.8,True,34.5,True,32.5,True,47.0,True,30.3,True
+121,15:36,336.7,City / Barbican,51.51307,-0.09255,Holborn / Bloomsbury,51.52412,-0.12427,2.52,3.31,15.5,16:36,46.5,True,30.3,True,38.4,True,47.7,True,44.7,True
+122,15:37,337.1,Westminster / Victoria,51.49369,-0.13506,Westminster / Victoria,51.50458,-0.139,1.24,1.9,8.6,16:37,49.1,True,35.4,True,36.0,True,43.4,True,31.7,True
+123,15:39,339.7,Marylebone,51.52168,-0.15469,Knightsbridge / Sloane St,51.50057,-0.16391,2.43,3.64,16.7,16:39,45.7,True,42.4,True,56.1,True,62.1,False,30.5,True
+124,15:40,340.8,Soho / Regent St,51.51324,-0.13903,Westminster / Victoria,51.49447,-0.13561,2.1,3.39,15.8,16:40,51.9,True,38.0,True,41.5,True,41.7,True,26.8,True
+125,15:41,341.9,Marylebone,51.51953,-0.15242,City / Barbican,51.50615,-0.07451,5.6,7.04,34.6,16:41,84.9,False,60.8,False,69.4,False,82.6,False,52.7,True
+126,15:44,344.7,City / Barbican,51.51869,-0.09398,Holborn / Bloomsbury,51.51353,-0.11113,1.32,1.99,9.7,16:44,58.0,True,23.8,True,38.1,True,44.1,True,24.4,True
+127,15:45,345.3,South Bank / Southwark,51.50141,-0.10443,South Kensington,51.49031,-0.15791,3.91,5.06,23.0,16:45,64.7,False,48.4,True,71.0,False,63.3,False,37.5,True
+128,15:58,358.4,Knightsbridge / Sloane St,51.50234,-0.15646,Westminster / Victoria,51.49867,-0.12903,1.94,2.54,11.4,16:58,50.5,True,33.7,True,24.4,True,33.2,True,30.5,True
+129,16:00,360.5,Seven Dials / Covent Garden,51.5123,-0.12116,City / Barbican,51.51977,-0.08633,2.55,3.27,15.7,17:00,31.1,True,29.6,True,28.3,True,35.5,True,26.9,True
+130,16:00,360.6,South Kensington,51.49795,-0.16823,Belgravia,51.4908,-0.14853,1.58,2.14,9.2,17:00,20.8,True,36.3,True,42.5,True,41.3,True,24.4,True
+131,16:00,360.7,Soho / Regent St,51.51092,-0.14159,South Kensington,51.49429,-0.18503,3.53,5.13,21.2,17:00,58.0,True,43.7,True,48.8,True,51.7,True,36.0,True
+132,16:01,361.7,Knightsbridge / Sloane St,51.49992,-0.16313,Mayfair / Bond St,51.50572,-0.12362,2.81,3.54,16.5,17:01,66.9,False,37.6,True,41.4,True,59.9,True,34.4,True
+133,16:04,364.0,Knightsbridge / Sloane St,51.49693,-0.16365,Soho / Regent St,51.5097,-0.14885,1.75,2.44,10.8,17:04,58.1,True,53.0,True,52.2,True,47.2,True,38.6,True
+134,16:07,367.8,Seven Dials / Covent Garden,51.51535,-0.12913,South Bank / Southwark,51.49929,-0.09817,2.79,3.32,14.8,17:07,63.2,False,34.6,True,58.5,True,58.3,True,36.3,True
+135,16:12,372.1,Mayfair / Bond St,51.51115,-0.14536,Holborn / Bloomsbury,51.52066,-0.09909,3.38,4.63,20.9,17:12,40.0,True,27.6,True,38.8,True,41.2,True,24.1,True
+136,16:13,373.8,Shoreditch / Spitalfields edge,51.5194,-0.08366,Soho / Regent St,51.51649,-0.13201,3.37,4.21,21.3,17:13,65.0,False,32.3,True,37.7,True,42.0,True,32.3,True
+137,16:24,384.0,Soho / Regent St,51.51285,-0.14113,City / Barbican,51.53232,-0.07925,4.8,5.94,26.9,17:24,29.9,True,45.6,True,33.4,True,40.6,True,29.2,True
+138,16:29,389.8,Seven Dials / Covent Garden,51.51013,-0.12785,Marylebone,51.52136,-0.16749,3.02,4.29,19.3,17:29,45.2,True,39.6,True,27.3,True,36.7,True,27.3,True
+139,16:33,393.5,Seven Dials / Covent Garden,51.50907,-0.12814,City / Barbican,51.52795,-0.10057,2.84,3.54,17.0,17:33,29.3,True,28.3,True,27.5,True,40.6,True,27.5,True
+140,16:34,394.2,Belgravia,51.49887,-0.15589,Mayfair / Bond St,51.51426,-0.14137,1.99,2.44,11.0,17:34,62.8,False,30.5,True,54.4,True,67.7,False,23.9,True
+141,16:34,394.7,Belgravia,51.49805,-0.14922,Knightsbridge / Sloane St,51.50949,-0.16433,1.65,2.33,13.7,17:34,46.0,True,26.8,True,27.5,True,31.9,True,26.6,True
+142,16:37,397.9,Soho / Regent St,51.51261,-0.14048,City / Barbican,51.49459,-0.09003,4.03,5.64,25.4,17:37,49.6,True,38.9,True,41.2,True,44.5,True,34.6,True
+143,16:45,405.3,Knightsbridge / Sloane St,51.50213,-0.15579,Mayfair / Bond St,51.50925,-0.15538,0.79,1.87,8.1,17:45,26.4,True,35.7,True,22.2,True,27.7,True,32.7,True
+144,16:45,405.3,Knightsbridge / Sloane St,51.50256,-0.16356,Westminster / Victoria,51.49984,-0.15371,0.75,1.48,6.5,17:45,44.6,True,18.3,True,22.3,True,23.5,True,15.4,True
+145,16:47,407.5,Marylebone,51.52165,-0.15609,Knightsbridge / Sloane St,51.49378,-0.14424,3.21,4.6,21.4,17:47,63.4,False,49.5,True,55.1,True,54.0,True,43.1,True
+146,16:47,407.8,Seven Dials / Covent Garden,51.51213,-0.12772,South Kensington,51.50127,-0.17609,3.56,4.52,21.0,17:47,56.8,True,31.7,True,31.9,True,42.0,True,30.6,True
+147,16:50,410.7,Mayfair / Bond St,51.51191,-0.14679,Westminster / Victoria,51.49657,-0.13703,1.83,3.11,14.7,17:50,33.0,True,49.4,True,57.7,True,32.4,True,31.9,True
+148,16:55,415.9,South Bank / Southwark,51.50388,-0.10307,Mayfair / Bond St,51.52036,-0.16564,4.71,6.28,27.8,17:55,54.8,True,52.1,True,55.3,True,49.5,True,43.3,True
+149,16:56,416.1,Seven Dials / Covent Garden,51.5168,-0.12875,Mayfair / Bond St,51.51146,-0.12465,0.66,0.97,4.2,17:56,36.5,True,19.3,True,23.3,True,32.5,True,19.3,True
+150,16:57,417.3,Belgravia,51.49725,-0.15328,Mayfair / Bond St,51.51337,-0.14115,1.98,2.65,11.9,17:57,48.5,True,47.3,True,40.3,True,66.3,False,31.3,True
+151,16:58,418.4,Shoreditch / Spitalfields edge,51.52446,-0.07605,City / Barbican,51.52305,-0.08902,0.91,1.69,7.7,17:58,45.1,True,20.1,True,17.0,True,40.1,True,20.1,True
+152,17:00,420.8,Shoreditch / Spitalfields edge,51.52608,-0.07491,Paddington / Bayswater edge,51.50791,-0.17733,7.38,9.09,41.3,18:00,90.4,False,53.0,True,55.4,True,89.6,False,53.0,True
+153,17:01,421.7,Westminster / Victoria,51.49535,-0.13012,South Kensington,51.49684,-0.16957,2.74,3.74,17.8,18:01,54.4,True,31.0,True,38.8,True,44.3,True,32.0,True
+154,17:02,422.0,Soho / Regent St,51.51151,-0.13535,Knightsbridge / Sloane St,51.5002,-0.16664,2.51,4.18,18.3,18:02,42.1,True,50.4,True,43.0,True,41.5,True,24.0,True
+155,17:03,423.0,Mayfair / Bond St,51.5121,-0.15061,Mayfair / Bond St,51.51922,-0.15385,0.82,0.95,4.2,18:03,38.7,True,38.0,True,16.1,True,21.6,True,16.1,True
+156,17:09,429.2,Shoreditch / Spitalfields edge,51.52224,-0.08309,Shoreditch / Spitalfields edge,51.5143,-0.08197,0.89,1.54,7.7,18:09,45.4,True,22.1,True,32.9,True,25.4,True,22.1,True
+157,17:10,430.7,Soho / Regent St,51.5131,-0.14158,Knightsbridge / Sloane St,51.50112,-0.17391,2.61,3.73,15.2,18:10,66.8,False,48.9,True,50.1,True,61.6,False,39.0,True
+158,17:12,432.5,Knightsbridge / Sloane St,51.50034,-0.16057,Westminster / Victoria,51.4849,-0.13227,2.61,4.31,20.3,18:12,42.8,True,35.1,True,44.1,True,42.7,True,28.4,True
+159,17:12,432.5,Knightsbridge / Sloane St,51.49688,-0.15606,Holborn / Bloomsbury,51.51036,-0.12332,2.72,3.4,16.7,18:12,53.9,True,41.4,True,51.8,True,44.5,True,28.2,True
+160,17:13,433.3,Seven Dials / Covent Garden,51.51785,-0.12724,South Bank / Southwark,51.49121,-0.09722,3.62,4.39,20.4,18:13,47.3,True,44.9,True,29.1,True,38.4,True,28.6,True
+161,17:14,434.2,Soho / Regent St,51.51421,-0.13737,Holborn / Bloomsbury,51.51236,-0.12653,0.78,1.2,5.1,18:14,45.2,True,27.7,True,29.5,True,39.8,True,33.7,True
+162,17:17,437.7,Mayfair / Bond St,51.51005,-0.14343,Belgravia,51.48925,-0.14911,2.35,3.17,14.4,18:17,63.9,False,31.2,True,30.1,True,57.4,True,24.7,True
+163,17:18,438.8,Mayfair / Bond St,51.51053,-0.15177,Westminster / Victoria,51.50194,-0.1419,1.17,1.67,7.8,18:18,46.8,True,23.6,True,33.4,True,56.0,True,23.4,True
+164,17:20,440.9,Mayfair / Bond St,51.51531,-0.14852,Seven Dials / Covent Garden,51.50899,-0.12521,1.76,2.28,11.3,18:20,56.1,True,52.8,True,53.5,True,53.5,True,31.6,True
+165,17:21,442.0,City / Barbican,51.51813,-0.10191,Seven Dials / Covent Garden,51.50954,-0.11216,1.19,2.21,10.1,18:21,63.2,False,31.4,True,49.1,True,59.2,True,31.3,True
+166,17:24,444.6,Seven Dials / Covent Garden,51.51156,-0.13418,Knightsbridge / Sloane St,51.50384,-0.15627,1.75,2.48,12.4,18:24,53.3,True,24.8,True,50.1,True,46.2,True,40.4,True
+167,17:28,448.1,Soho / Regent St,51.51234,-0.13888,Marylebone,51.52078,-0.13277,1.03,1.42,7.1,18:28,49.0,True,31.7,True,40.7,True,40.6,True,33.3,True
+168,17:34,454.3,Mayfair / Bond St,51.51289,-0.15042,Seven Dials / Covent Garden,51.51492,-0.13756,0.92,1.02,4.8,18:34,59.0,True,38.8,True,28.4,True,36.0,True,27.4,True
+169,17:36,456.5,Seven Dials / Covent Garden,51.50907,-0.11997,Marylebone,51.52136,-0.14353,2.13,3.31,14.8,18:36,53.5,True,38.4,True,41.9,True,46.2,True,29.4,True
+170,17:37,457.9,Marylebone,51.52081,-0.15284,Paddington / Bayswater edge,51.51641,-0.18023,1.96,2.48,11.8,18:37,56.1,True,48.5,True,49.8,True,46.7,True,35.1,True
+171,17:38,458.8,Soho / Regent St,51.51563,-0.13427,Mayfair / Bond St,51.51258,-0.1486,1.05,1.34,6.5,18:38,35.9,True,36.6,True,39.6,True,57.7,True,18.4,True
+172,17:39,459.0,Mayfair / Bond St,51.51193,-0.1478,Shoreditch / Spitalfields edge,51.51967,-0.0897,4.12,5.06,23.8,18:39,65.8,False,50.3,True,42.6,True,53.1,True,30.3,True
+173,17:42,462.1,Shoreditch / Spitalfields edge,51.52506,-0.07457,Holborn / Bloomsbury,51.52049,-0.11702,2.98,3.46,16.7,18:42,70.1,False,30.6,True,56.9,True,65.2,False,33.0,True
+174,17:43,463.7,Westminster / Victoria,51.49843,-0.13245,Mayfair / Bond St,51.50299,-0.13859,0.66,1.36,6.2,18:43,43.5,True,25.1,True,37.9,True,50.9,True,19.8,True
+175,17:44,464.2,Soho / Regent St,51.51077,-0.14199,Marylebone,51.51862,-0.14296,0.88,1.29,6.6,18:44,46.4,True,28.1,True,46.2,True,42.7,True,24.8,True
+176,17:45,465.9,Seven Dials / Covent Garden,51.51216,-0.12573,Mayfair / Bond St,51.50484,-0.15952,2.48,4.61,23.0,18:45,61.1,False,53.3,True,67.2,False,70.8,False,40.9,True
+177,17:46,466.6,Knightsbridge / Sloane St,51.50293,-0.16099,Belgravia,51.49234,-0.15634,1.22,1.64,7.4,18:46,57.4,True,20.4,True,38.6,True,41.5,True,20.3,True
+178,17:53,473.1,Mayfair / Bond St,51.51699,-0.14576,Holborn / Bloomsbury,51.5143,-0.12075,1.76,2.36,12.2,18:53,55.3,True,40.4,True,42.6,True,49.1,True,26.7,True
+179,17:56,476.5,Seven Dials / Covent Garden,51.51216,-0.12857,Westminster / Victoria,51.49055,-0.1332,2.43,3.08,16.3,18:56,54.0,True,50.0,True,37.8,True,47.0,True,27.6,True
+180,17:57,477.1,Holborn / Bloomsbury,51.52066,-0.11852,Knightsbridge / Sloane St,51.49494,-0.16481,4.3,5.57,27.0,18:57,91.3,False,58.7,True,68.4,False,85.4,False,50.0,True
+181,17:59,479.6,Knightsbridge / Sloane St,51.50219,-0.15561,Seven Dials / Covent Garden,51.50587,-0.12053,2.47,4.4,20.9,18:59,78.6,False,47.0,True,63.0,False,74.6,False,39.0,True
+182,18:03,483.1,Seven Dials / Covent Garden,51.51738,-0.13102,Mayfair / Bond St,51.50505,-0.14874,1.84,2.86,12.5,19:03,52.4,True,21.8,True,42.5,True,60.9,False,25.4,True
+183,18:04,484.5,Mayfair / Bond St,51.51128,-0.14851,Knightsbridge / Sloane St,51.50568,-0.16608,1.37,2.1,12.1,19:04,51.9,True,29.0,True,32.1,True,44.6,True,25.2,True
+184,18:05,485.1,Knightsbridge / Sloane St,51.49841,-0.15219,Shoreditch / Spitalfields edge,51.52451,-0.07897,5.85,7.47,33.7,19:05,84.8,False,61.4,False,75.9,False,82.0,False,51.4,True
+185,18:05,485.6,Knightsbridge / Sloane St,51.4997,-0.15738,Soho / Regent St,51.5152,-0.13742,2.21,2.7,12.1,19:05,46.7,True,24.4,True,35.8,True,51.8,True,27.0,True
+186,18:08,488.4,Knightsbridge / Sloane St,51.50133,-0.15934,Soho / Regent St,51.5241,-0.12668,3.4,4.35,20.0,19:08,64.0,False,34.9,True,70.4,False,61.1,False,33.5,True
+187,18:10,490.3,Soho / Regent St,51.5183,-0.13153,City / Barbican,51.52202,-0.07971,3.61,4.4,20.5,19:10,70.7,False,51.9,True,61.6,False,65.2,False,38.8,True
+188,18:13,493.9,Mayfair / Bond St,51.5101,-0.15454,Westminster / Victoria,51.49273,-0.12199,2.97,4.43,21.1,19:13,70.8,False,48.0,True,52.8,True,54.8,True,37.2,True
+189,18:14,494.4,Mayfair / Bond St,51.50839,-0.14954,Westminster / Victoria,51.49367,-0.12717,2.25,3.44,15.5,19:14,68.5,False,36.9,True,40.2,True,46.2,True,28.6,True
+190,18:15,495.2,Mayfair / Bond St,51.51199,-0.14956,Belgravia,51.49704,-0.14908,1.66,2.33,10.9,19:15,64.7,False,28.7,True,57.4,True,64.1,False,21.5,True
+191,18:15,496.0,Seven Dials / Covent Garden,51.51624,-0.13468,Shoreditch / Spitalfields edge,51.52541,-0.07826,4.04,4.63,23.3,19:15,64.2,False,37.5,True,51.4,True,64.8,False,38.4,True
+192,18:19,499.4,Mayfair / Bond St,51.51217,-0.14544,Seven Dials / Covent Garden,51.51958,-0.11871,2.03,2.88,13.9,19:19,66.1,False,49.5,True,48.6,True,41.0,True,25.6,True
+193,18:21,501.8,Marylebone,51.52168,-0.1507,Westminster / Victoria,51.49165,-0.12857,3.67,4.88,22.7,19:21,66.2,False,54.4,True,61.6,False,47.8,True,50.1,True
+194,18:23,503.2,Mayfair / Bond St,51.50858,-0.15284,Westminster / Victoria,51.49566,-0.12843,2.22,3.15,14.4,19:23,67.9,False,45.2,True,46.9,True,55.1,True,44.5,True
+195,18:26,506.7,Mayfair / Bond St,51.5121,-0.15011,Marylebone,51.51889,-0.14613,0.8,1.45,7.0,19:26,42.8,True,27.9,True,33.1,True,39.1,True,19.2,True
+196,18:32,512.2,Seven Dials / Covent Garden,51.51688,-0.13398,South Bank / Southwark,51.50083,-0.08703,3.71,4.49,20.3,19:32,65.2,False,42.6,True,63.4,False,47.5,True,32.2,True
+197,18:34,514.9,City / Barbican,51.5173,-0.09688,Mayfair / Bond St,51.51257,-0.15266,3.9,4.92,24.1,19:34,76.6,False,30.6,True,60.6,False,64.5,False,41.2,True
+198,18:38,518.6,Knightsbridge / Sloane St,51.50331,-0.1633,Belgravia,51.50161,-0.14634,1.19,1.36,5.4,19:38,57.0,True,15.6,True,39.3,True,32.9,True,15.6,True
+199,18:38,518.9,Seven Dials / Covent Garden,51.51316,-0.12462,Holborn / Bloomsbury,51.52197,-0.11007,1.41,1.97,10.6,19:38,63.5,False,31.8,True,48.0,True,41.6,True,23.3,True
+200,18:43,523.5,South Bank / Southwark,51.50475,-0.09718,City / Barbican,51.51219,-0.10253,0.91,1.37,7.2,19:43,71.2,False,21.8,True,64.9,False,59.9,True,27.5,True
+201,18:44,524.1,South Kensington,51.49424,-0.17564,Holborn / Bloomsbury,51.52364,-0.13314,4.4,5.77,26.3,19:44,110.8,False,50.8,True,77.8,False,79.8,False,44.9,True
+202,18:44,524.5,Mayfair / Bond St,51.50973,-0.15376,Seven Dials / Covent Garden,51.51282,-0.12998,1.68,2.27,10.2,19:44,82.4,False,36.0,True,70.7,False,57.0,True,26.2,True
+203,18:49,529.4,Shoreditch / Spitalfields edge,51.52,-0.08338,Mayfair / Bond St,51.50961,-0.14819,4.64,5.47,26.3,19:49,97.7,False,46.5,True,70.0,False,85.3,False,47.3,True
+204,18:50,530.3,Mayfair / Bond St,51.51099,-0.14858,Knightsbridge / Sloane St,51.50779,-0.16111,0.94,1.59,7.1,19:50,66.1,False,33.0,True,47.0,True,40.9,True,18.9,True
+205,18:56,536.5,Mayfair / Bond St,51.50949,-0.14914,South Bank / Southwark,51.49869,-0.09592,3.88,5.21,23.5,19:56,69.3,False,41.0,True,70.1,False,64.1,False,38.6,True
+206,18:59,539.1,Seven Dials / Covent Garden,51.51248,-0.12897,Mayfair / Bond St,51.49951,-0.14306,1.74,2.5,13.2,19:59,60.9,False,46.2,True,45.4,True,48.9,True,30.0,True
+207,19:02,542.7,Shoreditch / Spitalfields edge,51.52632,-0.08245,South Kensington,51.49262,-0.16813,7.02,9.11,40.9,20:02,119.1,False,58.5,True,99.6,False,103.4,False,58.5,True
+208,19:02,542.9,Seven Dials / Covent Garden,51.51604,-0.13524,Knightsbridge / Sloane St,51.50479,-0.17192,2.83,4.06,16.8,20:02,70.0,False,38.4,True,41.2,True,56.7,True,27.3,True
+209,19:04,545.0,Mayfair / Bond St,51.51238,-0.14723,Seven Dials / Covent Garden,51.50274,-0.13371,1.42,2.83,12.9,20:04,61.8,False,54.1,True,62.7,False,51.2,True,31.6,True
+210,19:05,545.3,Shoreditch / Spitalfields edge,51.52216,-0.07669,Marylebone,51.53171,-0.15586,5.59,7.47,33.3,20:05,94.8,False,48.1,True,81.5,False,54.8,True,53.6,True
+211,19:05,545.7,Mayfair / Bond St,51.50883,-0.14851,South Kensington,51.50293,-0.17876,2.2,2.99,12.2,20:05,75.0,False,35.9,True,56.8,True,45.9,True,24.3,True
+212,19:06,546.3,South Bank / Southwark,51.50327,-0.09834,Seven Dials / Covent Garden,51.51775,-0.11371,1.93,2.68,11.6,20:06,63.7,False,23.6,True,49.4,True,53.3,True,23.6,True
+213,19:06,546.5,Soho / Regent St,51.51252,-0.13131,Shoreditch / Spitalfields edge,51.51616,-0.08367,3.33,4.28,20.6,20:06,78.3,False,47.1,True,62.6,False,61.6,False,43.5,True
+214,19:09,549.2,Soho / Regent St,51.51428,-0.13114,Paddington / Bayswater edge,51.52229,-0.15397,1.82,2.53,11.7,20:09,71.7,False,28.1,True,55.0,True,53.7,True,26.3,True
+215,19:14,554.4,Soho / Regent St,51.51582,-0.13727,Belgravia,51.49561,-0.14042,2.26,3.69,18.0,20:14,85.0,False,37.0,True,78.1,False,61.9,False,39.1,True
+216,19:15,555.5,Seven Dials / Covent Garden,51.51388,-0.1248,City / Barbican,51.50727,-0.10046,1.84,2.91,12.6,20:15,79.4,False,25.9,True,63.9,False,57.0,True,29.3,True
+217,19:21,561.1,Seven Dials / Covent Garden,51.51626,-0.12572,Knightsbridge / Sloane St,51.50237,-0.15392,2.49,3.6,16.2,20:21,78.5,False,36.8,True,56.1,True,60.9,False,36.8,True
+218,19:26,566.3,Mayfair / Bond St,51.51382,-0.14612,Holborn / Bloomsbury,51.51811,-0.11164,2.44,3.14,14.8,20:26,71.8,False,35.3,True,56.1,True,58.6,True,28.4,True
+219,19:27,567.6,Belgravia,51.50253,-0.14951,Mayfair / Bond St,51.51133,-0.14991,0.98,1.52,7.0,20:27,64.1,False,23.7,True,59.5,True,47.2,True,21.1,True
+220,19:28,569.0,Knightsbridge / Sloane St,51.50001,-0.15624,Knightsbridge / Sloane St,51.51457,-0.16337,1.69,2.33,9.4,20:28,79.1,False,33.8,True,54.5,True,52.3,True,22.7,True
+221,19:30,570.5,Seven Dials / Covent Garden,51.51732,-0.12677,Seven Dials / Covent Garden,51.51066,-0.12211,0.81,1.18,5.2,20:30,69.0,False,18.1,True,45.2,True,43.8,True,14.0,True
+222,19:33,573.1,Seven Dials / Covent Garden,51.51023,-0.1312,Holborn / Bloomsbury,51.51756,-0.12127,1.07,1.89,9.3,20:33,85.0,False,32.3,True,67.0,False,61.6,False,25.9,True
+223,19:34,574.4,Holborn / Bloomsbury,51.51815,-0.12607,Paddington / Bayswater edge,51.52166,-0.16987,3.06,4.02,18.1,20:34,82.4,False,37.7,True,65.7,False,66.8,False,37.7,True
+224,19:40,580.8,Seven Dials / Covent Garden,51.51406,-0.13006,Marylebone,51.51353,-0.15628,1.82,2.67,12.1,20:40,77.2,False,28.1,True,55.3,True,49.0,True,32.0,True
+225,19:47,587.3,Seven Dials / Covent Garden,51.51333,-0.13059,Paddington / Bayswater edge,51.52341,-0.17247,3.11,4.44,19.3,20:47,75.6,False,39.7,True,59.9,True,51.3,True,38.0,True
+226,19:48,588.3,Marylebone,51.5204,-0.15675,Soho / Regent St,51.50978,-0.14912,1.29,1.68,7.7,20:48,64.5,False,29.3,True,63.0,False,65.6,False,24.0,True
+227,19:49,589.5,Shoreditch / Spitalfields edge,51.52165,-0.07748,Soho / Regent St,51.51113,-0.12964,3.8,4.89,21.8,20:49,89.4,False,38.0,True,74.4,False,66.9,False,37.6,True
+228,19:49,589.7,Knightsbridge / Sloane St,51.50181,-0.16333,South Kensington,51.49305,-0.1683,1.03,1.39,5.8,20:49,81.5,False,17.0,True,43.0,True,60.0,True,15.4,True
+229,19:50,590.7,Belgravia,51.49666,-0.14902,City / Barbican,51.49533,-0.08932,4.14,5.44,24.9,20:50,107.6,False,50.4,True,87.4,False,74.5,False,50.9,True
+230,19:54,594.2,Marylebone,51.51924,-0.1527,Westminster / Victoria,51.49234,-0.13057,3.36,4.83,22.6,20:54,92.0,False,40.6,True,72.7,False,76.8,False,35.3,True
+231,19:54,595.0,Mayfair / Bond St,51.51098,-0.14818,Knightsbridge / Sloane St,51.50036,-0.16519,1.67,2.5,11.3,20:54,69.2,False,33.4,True,54.4,True,38.9,True,26.8,True
+232,19:58,598.9,Mayfair / Bond St,51.5147,-0.14372,Seven Dials / Covent Garden,51.50482,-0.13847,1.16,2.07,9.8,20:58,67.8,False,31.5,True,56.0,True,51.2,True,22.8,True

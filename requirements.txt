@@ -1,0 +1,9 @@
+numpy
+matplotlib
+scipy
+networkx
+osmnx>=2.0
+pandas
+openpyxl
+imageio-ffmpeg   # bundles an ffmpeg binary for --save (no system ffmpeg needed)
+pytest
